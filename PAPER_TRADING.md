@@ -24,16 +24,17 @@ Starting Capital: **$700** | Strategy: `strategy_live.py` | Started: 2026-11-19
 | 16 | 2026-12-04 | $720.08 | $+3.06 | +0.43% | +2.87% |
 | 17 | 2026-12-05 | $716.89 | $-3.19 | -0.44% | +2.41% |
 | 18 | 2026-12-06 | $720.86 | $+3.97 | +0.55% | +2.98% |
-| 19 | 2026-12-07 | $718.67 | $-2.19 | -0.30% | +2.67% |
+| 19 | 2026-12-07 | $721.10 | $+0.24 | +0.03% | +3.01% |
+| 20 | 2026-12-08 | $723.83 | $+2.73 | +0.38% | +3.40% |
 
 ## Current Status
 
 | Metric | Value |
 |--------|-------|
-| Equity | **$718.67** |
-| Total Return | **+2.67%** |
-| Realized PnL | $14.0747 |
-| Peak Equity | $720.86 |
-| Max Drawdown | 0.30% |
-| Positions | SHORT SOL $18 |
-| Last Updated | 2026-12-07 06:49 UTC |
+| Equity | **$723.83** |
+| Total Return | **+3.40%** |
+| Realized PnL | $8.7684 |
+| Peak Equity | $723.83 |
+| Max Drawdown | 0.00% |
+| Positions | LONG SOL $21, SHORT ETH $36 |
+| Last Updated | 2026-12-08 10:10 UTC |
