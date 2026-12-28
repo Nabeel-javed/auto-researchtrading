@@ -44,16 +44,17 @@ Starting Capital: **$700** | Strategy: `strategy_live.py` | Started: 2026-11-19
 | 36 | 2026-12-24 | $764.17 | $+2.20 | +0.29% | +9.17% |
 | 37 | 2026-12-25 | $762.12 | $-2.05 | -0.27% | +8.87% |
 | 38 | 2026-12-26 | $766.22 | $+4.10 | +0.54% | +9.46% |
-| 39 | 2026-12-27 | $766.31 | $+0.09 | +0.01% | +9.47% |
+| 39 | 2026-12-27 | $761.95 | $-4.27 | -0.56% | +8.85% |
+| 40 | 2026-12-28 | $749.10 | $-12.85 | -1.69% | +7.01% |
 
 ## Current Status
 
 | Metric | Value |
 |--------|-------|
-| Equity | **$766.31** |
-| Total Return | **+9.47%** |
-| Realized PnL | $17.0036 |
+| Equity | **$749.10** |
+| Total Return | **+7.01%** |
+| Realized PnL | $15.9149 |
 | Peak Equity | $766.31 |
-| Max Drawdown | 0.00% |
-| Positions | SHORT BTC $39, SHORT SOL $19 |
-| Last Updated | 2026-12-27 04:45 UTC |
+| Max Drawdown | 2.25% |
+| Positions | SHORT BTC $52, SHORT SOL $26 |
+| Last Updated | 2026-12-28 05:12 UTC |
